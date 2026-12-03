@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=180&section=header&text=Davi%20dos%20Santos%20Silva&fontSize=36&fontColor=c9d1d9&fontAlignY=30&desc=Desenvolvedor%20Mobile%20%26%20Front-end%20%7C%20ADS%20na%20USCS&descSize=16&descColor=8b949e&descAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=180&section=header&text=Davi%20dos%20Santos%20Silva&fontSize=36&fontColor=c9d1d9&fontAlignY=30&desc=Desenvolvedor%20Mobile%20%26amp%3B%20Front-end%20%7C%20ADS%20na%20USCS&descSize=16&descColor=8b949e&descAlignY=50" width="100%" />
 
 <div align="center">
 
